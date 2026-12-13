@@ -11,8 +11,43 @@ IntelliHire is an AI-powered interview and recruitment portal built with Flask. 
 - Interview reports and scores
 - PostgreSQL storage through SQLAlchemy
 
-## Requirements
+## Feature screenshots
 
+These screenshots show the main portal screens. The report examples use fictional demo data.
+
+### Home and navigation
+
+![IntelliHire home page](docs/features/home.png)
+
+### Apply for a job
+
+![Job application form](docs/features/apply-for-job.png)
+
+### Start an interview
+
+![Candidate interview sign-in](docs/features/interview-login.png)
+
+### AI interview with voice and text input
+
+![AI interview session](docs/features/ai-interview-session.png)
+
+### Post a job
+
+![Job posting form](docs/features/post-a-job.png)
+
+### Open job reports
+
+![Job reports sign-in](docs/features/job-reports.png)
+
+### Review candidate scores
+
+![Candidate report list with fictional demo data](docs/features/candidate-report-list-demo.png)
+
+### Read an interview report
+
+![Interview report detail with fictional demo data](docs/features/interview-report-demo.png)
+
+## Requirements
 - Python 3.12
 - PostgreSQL database (for example, Neon)
 - Google Gemini API key
