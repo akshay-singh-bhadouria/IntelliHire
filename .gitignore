@@ -1,0 +1,11 @@
+__pycache__/
+.venv/
+.env
+myenv/
+migrations/
+static/resumes/
+static/temp_audio.wav
+static/images/apply.png
+static/images/interview.png
+static/images/report.png
+static/images/reports.png
